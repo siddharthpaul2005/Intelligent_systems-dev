@@ -1,0 +1,33 @@
+[project]
+name = "ai-from-first-principles"
+version = "0.1.0"
+description = "Reconstructing modern AI from first principles: notes, derivations, implementations, experiments."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=2.1",
+    "matplotlib>=3.9",
+    "pyyaml>=6.0",
+    "torch>=2.6",
+]
+
+[dependency-groups]
+docs = [
+    "mkdocs>=1.6,<2",
+    "mkdocs-material>=9.5",
+    "pyyaml>=6.0",
+]
+dev = [
+    "pytest>=8",
+    "ipykernel>=6",
+]
+
+[tool.uv]
+default-groups = ["docs", "dev"]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

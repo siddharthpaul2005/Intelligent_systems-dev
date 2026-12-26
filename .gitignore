@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated website
+docs/
+site/
+
+# Data, checkpoints, large artifacts (never commit)
+datasets/**/raw/
+datasets/**/*.bin
+datasets/**/*.npy
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+wandb/
+runs/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

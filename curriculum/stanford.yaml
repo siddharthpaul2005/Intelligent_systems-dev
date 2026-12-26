@@ -1,0 +1,67 @@
+# Stanford supplementary curriculum — master checklist.
+# verified: false  => course number/offering/materials NOT yet checked against official
+#                     Stanford sources. Must be verified before any lecture is assigned.
+# public_materials notes come from prior knowledge and are unconfirmed until verified.
+# Categories: core_prerequisite | core_ai | advanced_ai | research_specialization | optional_support
+# completion: not_started | in_progress | assignments_done | complete
+
+courses:
+  # --- Core prerequisites ---
+  - {code: MATH 51,  title: "Linear Algebra, Multivariable Calculus, and Modern Applications", category: core_prerequisite, verified: false, completion: not_started}
+  - {code: CS109,    title: "Probability for Computer Scientists", category: core_prerequisite, verified: false, completion: not_started}
+  - {code: EE364A,   title: "Convex Optimization I", category: core_prerequisite, verified: false, completion: not_started, notes: "Boyd & Vandenberghe textbook is free online"}
+  - {code: CS205L,   title: "Continuous Mathematical Methods (ML emphasis)", category: core_prerequisite, verified: false, completion: not_started}
+
+  # --- Core AI ---
+  - {code: CS221,    title: "Artificial Intelligence: Principles and Techniques", category: core_ai, verified: false, completion: not_started}
+  - {code: CS229,    title: "Machine Learning", category: core_ai, priority: high, verified: partial, completion: in_progress, notes: "2026-12-26: cs229.stanford.edu shows Summer 2026 offering; course docs are Stanford-login only. Public: section/cs229-linalg.pdf (Kolter & Do, verified TOC). Lecture videos: verify the public YouTube playlist before assigning."}
+  - {code: CS230,    title: "Deep Learning", category: core_ai, priority: high, verified: false, completion: not_started}
+  - {code: CS224N,   title: "NLP with Deep Learning", category: core_ai, priority: high, verified: false, completion: not_started}
+  - {code: CS231N,   title: "Deep Learning for Computer Vision", category: core_ai, verified: false, completion: not_started}
+  - {code: CS336,    title: "Language Modeling from Scratch", category: core_ai, priority: milestone, verified: false, completion: not_started, notes: "Major practical milestone (phase 7)"}
+  - {code: CS25,     title: "Transformers United (seminar)", category: core_ai, priority: high, verified: false, completion: not_started}
+
+  # --- Advanced AI ---
+  - {code: CS228,    title: "Probabilistic Graphical Models", category: advanced_ai, verified: false, completion: not_started}
+  - {code: CS236,    title: "Deep Generative Models", category: advanced_ai, verified: false, completion: not_started}
+  - {code: CS229M,   title: "Machine Learning Theory", category: advanced_ai, verified: false, completion: not_started}
+  - {code: CS330,    title: "Deep Multi-Task and Meta Learning", category: advanced_ai, verified: false, completion: not_started}
+  - {code: CS234,    title: "Reinforcement Learning", category: advanced_ai, verified: false, completion: not_started}
+  - {code: CS224R,   title: "Deep Reinforcement Learning", category: advanced_ai, verified: false, completion: not_started}
+
+  # --- ML systems ---
+  - {code: CS229S,   title: "Systems for Machine Learning", category: advanced_ai, verified: false, completion: not_started}
+  - {code: CS329S,   title: "Machine Learning Systems Design", category: advanced_ai, verified: false, completion: not_started}
+  - {code: CS217,    title: "Hardware Accelerators for Machine Learning", category: advanced_ai, verified: false, completion: not_started}
+  - {code: CS246,    title: "Mining Massive Data Sets", category: optional_support, verified: false, completion: not_started}
+
+  # --- Research specialisations ---
+  - {code: CS224U,   title: "Natural Language Understanding", category: research_specialization, verified: false, completion: not_started}
+  - {code: CS224S,   title: "Spoken Language Processing", category: research_specialization, verified: false, completion: not_started}
+  - {code: CS224C,   title: "NLP for Computational Social Science", category: research_specialization, verified: false, completion: not_started}
+  - {code: CS224V,   title: "Conversational Virtual Assistants with Deep Learning", category: research_specialization, verified: false, completion: not_started}
+  - {code: CS224W,   title: "Machine Learning with Graphs", category: research_specialization, verified: false, completion: not_started}
+  - {code: CS231A,   title: "Computer Vision: From 3D Reconstruction to Recognition", category: research_specialization, verified: false, completion: not_started}
+  - {code: CS238,    title: "Decision Making under Uncertainty", category: research_specialization, verified: false, completion: not_started}
+
+  # --- Optional supporting ---
+  - {code: CS124,    title: "From Languages to Information", category: optional_support, verified: false, completion: not_started}
+  - {code: CS237A,   title: "Principles of Robot Autonomy I", category: optional_support, verified: false, completion: not_started}
+  - {code: CS237B,   title: "Principles of Robot Autonomy II", category: optional_support, verified: false, completion: not_started}
+  - {code: CS223A,   title: "Introduction to Robotics", category: optional_support, verified: false, completion: not_started}
+  - {code: CS271,    title: "Artificial Intelligence in Healthcare", category: optional_support, verified: false, completion: not_started}
+
+  # --- Listed by student; existence/number doubtful — verify or drop ---
+  - {code: CS229B,   title: "unknown", category: optional_support, verified: false, completion: not_started, notes: "Course number not recognised; verify"}
+  - {code: CS227A,   title: "unknown", category: optional_support, verified: false, completion: not_started, notes: "Course number not recognised; verify"}
+  - {code: CS227B,   title: "General Game Playing (historically)", category: optional_support, verified: false, completion: not_started, notes: "Verify current offering"}
+
+# Non-Stanford resources, recommended only at the point of use:
+external:
+  - "3Blue1Brown — Essence of Linear Algebra; Neural Networks series"
+  - "MIT OCW 18.06 Linear Algebra (Gilbert Strang)"
+  - "Deisenroth, Faisal, Ong — Mathematics for Machine Learning (free PDF)"
+  - "Goodfellow, Bengio, Courville — Deep Learning"
+  - "Zhang et al. — Dive into Deep Learning"
+  - "Andrej Karpathy — Neural Networks: Zero to Hero"
+  - "PyTorch docs; Hugging Face docs and courses; arXiv"

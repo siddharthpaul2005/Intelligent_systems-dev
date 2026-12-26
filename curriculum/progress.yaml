@@ -1,0 +1,159 @@
+# Authoritative progress record. Statuses:
+#   NOT_STARTED | LEARNING | IMPLEMENTED | EXPERIMENTED | DOCUMENTED | MASTERED
+# Raise a status only with evidence in the repo (paths in `evidence`). See CLAUDE.md.
+# `path` is the topic folder (created when the topic starts).
+
+meta:
+  started: 2026-12-26
+  current_topic: la-vectors-matrices
+  last_review: null
+
+phases:
+  - id: phase-0
+    title: Mathematical Foundations
+    folder: 00-mathematical-foundations
+    topics:
+      - {id: la-vectors-matrices, title: "Vectors, dot products, matrices, matrix-vector multiplication", path: 00-mathematical-foundations/01-vectors-and-matrices, status: LEARNING, evidence: []}
+      - {id: la-matmul-transforms, title: "Matrix multiplication, linear maps, composition", status: NOT_STARTED, evidence: []}
+      - {id: la-vector-spaces, title: "Vector spaces, span, basis, rank, null space", status: NOT_STARTED, evidence: []}
+      - {id: la-norms-orthogonality, title: "Norms, orthogonality, projections, Gram-Schmidt, QR", status: NOT_STARTED, evidence: []}
+      - {id: la-eigen, title: "Eigenvalues and eigenvectors, diagonalisation, spectral theorem", status: NOT_STARTED, evidence: []}
+      - {id: la-svd, title: "Singular Value Decomposition, low-rank approximation", status: NOT_STARTED, evidence: []}
+      - {id: num-linalg, title: "Floating point, conditioning, numerical stability", status: NOT_STARTED, evidence: []}
+      - {id: calc-derivatives, title: "Limits, derivatives, partial derivatives", status: NOT_STARTED, evidence: []}
+      - {id: calc-multivariable, title: "Gradients, Jacobians, Hessians, multivariable chain rule", status: NOT_STARTED, evidence: []}
+      - {id: calc-matrix-calculus, title: "Matrix calculus for ML", status: NOT_STARTED, evidence: []}
+      - {id: calc-comp-graphs, title: "Computational graphs, forward/reverse-mode autodiff", status: NOT_STARTED, evidence: []}
+      - {id: prob-basics, title: "Probability spaces, random variables, distributions", status: NOT_STARTED, evidence: []}
+      - {id: prob-conditional-bayes, title: "Conditional probability, Bayes' theorem, independence", status: NOT_STARTED, evidence: []}
+      - {id: prob-expectation, title: "Expectation, variance, covariance, concentration", status: NOT_STARTED, evidence: []}
+      - {id: prob-gaussian, title: "Gaussian and multivariate Gaussian distributions", status: NOT_STARTED, evidence: []}
+      - {id: stats-mle-map, title: "Maximum likelihood, MAP, Bayesian inference", status: NOT_STARTED, evidence: []}
+      - {id: opt-gd, title: "Gradient descent, SGD, convergence", status: NOT_STARTED, evidence: []}
+      - {id: opt-convex, title: "Convex optimisation, Lagrangians, constraints, KKT", status: NOT_STARTED, evidence: []}
+      - {id: info-theory, title: "Entropy, cross-entropy, KL divergence, mutual information", status: NOT_STARTED, evidence: []}
+
+  - id: phase-1
+    title: Classical Machine Learning
+    folder: 01-classical-machine-learning
+    topics:
+      - {id: ml-framing, title: "What is ML; supervised/unsupervised/RL; generalisation", status: NOT_STARTED, evidence: []}
+      - {id: ml-linreg, title: "Linear regression (closed form, GD, probabilistic view)", status: NOT_STARTED, evidence: []}
+      - {id: ml-logreg, title: "Logistic regression, softmax regression", status: NOT_STARTED, evidence: []}
+      - {id: ml-bias-variance, title: "Bias-variance, regularisation, model evaluation", status: NOT_STARTED, evidence: []}
+      - {id: ml-gda-nb, title: "Generative models: GDA, Naive Bayes", status: NOT_STARTED, evidence: []}
+      - {id: ml-svm-kernels, title: "SVMs and kernel methods", status: NOT_STARTED, evidence: []}
+      - {id: ml-trees, title: "Decision trees, random forests, boosting", status: NOT_STARTED, evidence: []}
+      - {id: ml-kmeans-gmm-em, title: "K-means, GMMs, EM", status: NOT_STARTED, evidence: []}
+      - {id: ml-pca, title: "PCA and dimensionality reduction", status: NOT_STARTED, evidence: []}
+      - {id: ml-features, title: "Feature engineering and data pipelines", status: NOT_STARTED, evidence: []}
+
+  - id: phase-2
+    title: Neural Networks
+    folder: 02-neural-networks
+    topics:
+      - {id: nn-perceptron, title: "Perceptron, activation functions", status: NOT_STARTED, evidence: []}
+      - {id: nn-mlp, title: "MLPs, forward propagation, loss functions", status: NOT_STARTED, evidence: []}
+      - {id: nn-backprop, title: "Backpropagation derived and implemented by hand", status: NOT_STARTED, evidence: []}
+      - {id: nn-autograd, title: "Build a scalar then tensor autograd engine", status: NOT_STARTED, evidence: []}
+      - {id: nn-init, title: "Initialisation, vanishing/exploding gradients", status: NOT_STARTED, evidence: []}
+      - {id: nn-norm-dropout, title: "BatchNorm, LayerNorm, dropout", status: NOT_STARTED, evidence: []}
+      - {id: nn-optimizers, title: "Momentum, RMSProp, Adam, AdamW, LR schedules", status: NOT_STARTED, evidence: []}
+      - {id: nn-numpy-library, title: "NumPy neural network library (implementations/)", status: NOT_STARTED, evidence: []}
+      - {id: nn-pytorch-internals, title: "PyTorch internals: tensors, strides, autograd, dispatch", status: NOT_STARTED, evidence: []}
+
+  - id: phase-3
+    title: Deep Learning
+    folder: 03-deep-learning
+    topics:
+      - {id: dl-cnn, title: "Convolutions and CNNs", status: NOT_STARTED, evidence: []}
+      - {id: dl-rnn, title: "RNNs, BPTT", status: NOT_STARTED, evidence: []}
+      - {id: dl-lstm-gru, title: "LSTMs and GRUs", status: NOT_STARTED, evidence: []}
+      - {id: dl-autoencoders, title: "Autoencoders, VAEs, representation learning", status: NOT_STARTED, evidence: []}
+      - {id: dl-transfer, title: "Transfer learning", status: NOT_STARTED, evidence: []}
+      - {id: dl-gpu-pipelines, title: "GPU acceleration and training pipelines", status: NOT_STARTED, evidence: []}
+
+  - id: phase-4
+    title: Natural Language Processing
+    folder: 04-natural-language-processing
+    topics:
+      - {id: nlp-representation, title: "Representing text: preprocessing, one-hot, tokens", status: NOT_STARTED, evidence: []}
+      - {id: nlp-word2vec, title: "Word2Vec (skip-gram, negative sampling) from scratch", status: NOT_STARTED, evidence: []}
+      - {id: nlp-glove, title: "GloVe", status: NOT_STARTED, evidence: []}
+      - {id: nlp-rnn-lm, title: "RNN language models", status: NOT_STARTED, evidence: []}
+      - {id: nlp-seq2seq, title: "Seq2seq, encoder-decoder, teacher forcing", status: NOT_STARTED, evidence: []}
+      - {id: nlp-bahdanau, title: "Additive (Bahdanau) attention", status: NOT_STARTED, evidence: []}
+
+  - id: phase-5
+    title: Attention
+    folder: 05-attention
+    topics:
+      - {id: att-qkv, title: "Query/Key/Value, scaled dot-product attention", status: NOT_STARTED, evidence: []}
+      - {id: att-self-multihead, title: "Self-attention, multi-head attention, masking", status: NOT_STARTED, evidence: []}
+      - {id: att-complexity, title: "Attention complexity and memory", status: NOT_STARTED, evidence: []}
+
+  - id: phase-6
+    title: Transformers
+    folder: 06-transformers
+    topics:
+      - {id: tf-positional, title: "Positional encodings", status: NOT_STARTED, evidence: []}
+      - {id: tf-blocks, title: "Residuals, LayerNorm, FFN, the Transformer block", status: NOT_STARTED, evidence: []}
+      - {id: tf-encoder-decoder, title: "Encoder, decoder, cross-attention; full Transformer", status: NOT_STARTED, evidence: []}
+      - {id: tf-paper, title: "Attention Is All You Need — critical reading and reproduction", status: NOT_STARTED, evidence: []}
+
+  - id: phase-7
+    title: Language Models
+    folder: 07-language-models
+    topics:
+      - {id: lm-ngram, title: "Statistical LMs, n-grams, perplexity", status: NOT_STARTED, evidence: []}
+      - {id: lm-bpe, title: "Tokenisation: BPE, byte-level BPE, SentencePiece (from scratch)", status: NOT_STARTED, evidence: []}
+      - {id: lm-data, title: "Pretraining data: collection, cleaning, dedup, filtering", status: NOT_STARTED, evidence: []}
+      - {id: lm-gpt, title: "GPT architecture from scratch", status: NOT_STARTED, evidence: []}
+      - {id: lm-train-small, title: "Train a small GPT from scratch on local GPU", status: NOT_STARTED, evidence: []}
+      - {id: lm-scaling, title: "Scaling laws (Kaplan, Chinchilla)", status: NOT_STARTED, evidence: []}
+      - {id: lm-cs336, title: "CS336 assignments milestone", status: NOT_STARTED, evidence: []}
+
+  - id: phase-8
+    title: LLM Engineering
+    folder: 08-llm-engineering
+    topics:
+      - {id: llm-arch-families, title: "Decoder-only, encoder-only, encoder-decoder; SLMs vs LLMs", status: NOT_STARTED, evidence: []}
+      - {id: llm-sft, title: "Instruction tuning / SFT", status: NOT_STARTED, evidence: []}
+      - {id: llm-peft, title: "LoRA, QLoRA, PEFT", status: NOT_STARTED, evidence: []}
+      - {id: llm-rlhf-dpo, title: "RLHF, PPO, DPO, preference optimisation", status: NOT_STARTED, evidence: []}
+      - {id: llm-compression, title: "Quantisation, pruning, distillation", status: NOT_STARTED, evidence: []}
+      - {id: llm-inference, title: "KV cache, sampling, speculative decoding, batching", status: NOT_STARTED, evidence: []}
+      - {id: llm-eval, title: "Evaluation and benchmarking", status: NOT_STARTED, evidence: []}
+
+  - id: phase-9
+    title: Advanced Architectures
+    folder: 09-advanced-architectures
+    topics:
+      - {id: adv-rope-gqa, title: "RoPE, MQA/GQA, RMSNorm, SwiGLU (modern LLM block)", status: NOT_STARTED, evidence: []}
+      - {id: adv-flashattention, title: "FlashAttention and sparse attention", status: NOT_STARTED, evidence: []}
+      - {id: adv-moe, title: "Mixture of Experts", status: NOT_STARTED, evidence: []}
+      - {id: adv-ssm-mamba, title: "State-space models, Mamba, hybrids", status: NOT_STARTED, evidence: []}
+      - {id: adv-stoch-calc, title: "Stochastic calculus essentials (for diffusion / SDEs)", status: NOT_STARTED, evidence: []}
+      - {id: adv-diffusion, title: "Diffusion and score-based generative models", status: NOT_STARTED, evidence: []}
+      - {id: adv-multimodal, title: "ViT, vision-language and audio-language models", status: NOT_STARTED, evidence: []}
+
+  - id: phase-10
+    title: Training Infrastructure and Systems
+    folder: 10-training-infrastructure
+    topics:
+      - {id: sys-gpu-arch, title: "GPU architecture and memory hierarchy", status: NOT_STARTED, evidence: []}
+      - {id: sys-cuda, title: "CUDA and Triton kernels", status: NOT_STARTED, evidence: []}
+      - {id: sys-mixed-precision, title: "Mixed precision, activation checkpointing", status: NOT_STARTED, evidence: []}
+      - {id: sys-distributed, title: "Data/tensor/pipeline parallelism, ZeRO/FSDP, communication", status: NOT_STARTED, evidence: []}
+      - {id: sys-serving, title: "Inference serving, deployment, monitoring", status: NOT_STARTED, evidence: []}
+
+  - id: phase-11
+    title: AI Research
+    folder: 11-ai-research
+    topics:
+      - {id: res-rag-embeddings, title: "Embedding models, vector search, RAG", status: NOT_STARTED, evidence: []}
+      - {id: res-rl, title: "Reinforcement learning foundations", status: NOT_STARTED, evidence: []}
+      - {id: res-agents-reasoning, title: "Agents, tool use, reasoning models", status: NOT_STARTED, evidence: []}
+      - {id: res-interp, title: "Interpretability and mechanistic interpretability", status: NOT_STARTED, evidence: []}
+      - {id: res-safety-eval, title: "Safety, reliability, evaluation methodology", status: NOT_STARTED, evidence: []}
+      - {id: res-method, title: "Experimental design, reproducibility, writing papers", status: NOT_STARTED, evidence: []}
