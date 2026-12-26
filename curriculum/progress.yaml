@@ -157,3 +157,42 @@ phases:
       - {id: res-interp, title: "Interpretability and mechanistic interpretability", status: NOT_STARTED, evidence: []}
       - {id: res-safety-eval, title: "Safety, reliability, evaluation methodology", status: NOT_STARTED, evidence: []}
       - {id: res-method, title: "Experimental design, reproducibility, writing papers", status: NOT_STARTED, evidence: []}
+
+# Parallel track, interleaved with the phases above (not a later phase).
+# Engineering skills needed to build the systems, not just to understand them.
+engineering_track:
+  - id: eng-pytorch
+    title: PyTorch from the inside out
+    folder: 10-training-infrastructure/pytorch
+    topics:
+      - {id: pt-tensors, title: "Tensors, dtypes, devices, strides, views, broadcasting", status: NOT_STARTED, evidence: []}
+      - {id: pt-autograd, title: "Autograd: graph construction, custom autograd.Function, hooks", status: NOT_STARTED, evidence: []}
+      - {id: pt-nn-module, title: "nn.Module, parameters, state_dict, optimizers, data loading", status: NOT_STARTED, evidence: []}
+      - {id: pt-training-loop, title: "Production training loop: AMP, grad accumulation, checkpointing, logging", status: NOT_STARTED, evidence: []}
+      - {id: pt-profiling, title: "Profiling: torch.profiler, memory snapshots, finding bottlenecks", status: NOT_STARTED, evidence: []}
+      - {id: pt-compile, title: "torch.compile, TorchDynamo/Inductor, custom C++/CUDA ops", status: NOT_STARTED, evidence: []}
+  - id: eng-systems
+    title: Systems programming
+    folder: 10-training-infrastructure/systems-programming
+    topics:
+      - {id: sp-c-cpp, title: "C and modern C++: memory, pointers, RAII, templates, build systems (CMake)", status: NOT_STARTED, evidence: []}
+      - {id: sp-computer-arch, title: "Computer architecture: caches, SIMD, memory bandwidth, roofline model", status: NOT_STARTED, evidence: []}
+      - {id: sp-os, title: "Operating systems: processes, threads, virtual memory, I/O, mmap", status: NOT_STARTED, evidence: []}
+      - {id: sp-concurrency, title: "Concurrency and parallelism: threads, locks, atomics, OpenMP", status: NOT_STARTED, evidence: []}
+      - {id: sp-linux-tooling, title: "Linux, shell, git, debugging (gdb), profilers (perf, Nsight)", status: NOT_STARTED, evidence: []}
+      - {id: sp-python-c, title: "Python internals and C extensions (pybind11), the GIL", status: NOT_STARTED, evidence: []}
+  - id: eng-gpu
+    title: GPU programming
+    folder: 10-training-infrastructure/gpu-programming
+    topics:
+      - {id: gpu-cuda-basics, title: "CUDA: threads/blocks/warps, memory hierarchy, coalescing", status: NOT_STARTED, evidence: []}
+      - {id: gpu-matmul, title: "Write a fast SGEMM kernel step by step (tiling, shared memory, tensor cores)", status: NOT_STARTED, evidence: []}
+      - {id: gpu-triton, title: "Triton kernels: fused softmax, layernorm, attention", status: NOT_STARTED, evidence: []}
+  - id: eng-distributed
+    title: Distributed systems
+    folder: 10-training-infrastructure/distributed-systems
+    topics:
+      - {id: ds-fundamentals, title: "Distributed systems fundamentals: networking, RPC, failures, consistency", status: NOT_STARTED, evidence: []}
+      - {id: ds-collectives, title: "Collective communication: all-reduce, ring/tree algorithms, NCCL", status: NOT_STARTED, evidence: []}
+      - {id: ds-parallelism, title: "DDP, FSDP/ZeRO, tensor and pipeline parallelism (implemented, run on cloud)", status: NOT_STARTED, evidence: []}
+      - {id: ds-serving, title: "Inference serving systems: batching, paged KV cache, scheduling (vLLM-style)", status: NOT_STARTED, evidence: []}

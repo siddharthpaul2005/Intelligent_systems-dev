@@ -8,6 +8,9 @@ The aim is to **derive it, implement it, train it, measure it, and then extend i
 is written up as a technical note with derivations, a from-scratch implementation,
 reproducible experiments, exercises and revision questions.
 
+
+**Website:** https://siddharthpaul2005.github.io/Intelligent_systems-dev/
+
 ## Curriculum
 
 | # | Area |

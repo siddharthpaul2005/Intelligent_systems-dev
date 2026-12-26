@@ -19,6 +19,15 @@ tracked in `progress.yaml`, and statuses move only when there is evidence.
 | 10 | Systems | Triton/CUDA kernels (fused softmax, matmul, FlashAttention-style); DDP/FSDP on cloud |
 | 11 | Research | Reproduce 2–3 papers; one original research project written up properly |
 
+## Engineering track (runs in parallel)
+
+| Track | When it starts | Capstone build |
+|---|---|---|
+| Systems programming (C/C++, architecture, OS, concurrency) | During phases 0–2 | Cache-aware matmul in C++ with SIMD + OpenMP, checked against the roofline model |
+| PyTorch internals | After the NumPy autograd engine | Custom autograd Functions, a profiled AMP training loop, a custom C++ op |
+| GPU programming | After phase 6 | SGEMM kernel tuned step by step; Triton fused attention |
+| Distributed systems | Phases 8–10 | Ring all-reduce built from scratch; DDP/FSDP and tensor parallelism on cloud GPUs; a mini vLLM-style server |
+
 ## Rough pacing (15–20 h/week)
 
 - Phases 0–2: about 4–6 months. The mathematics underlies everything else.

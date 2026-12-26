@@ -1,7 +1,9 @@
 site_name: AI from First Principles
 site_description: Reconstructing modern AI from its mathematical foundations to LLM-scale systems.
 docs_dir: docs
-# site_url / repo_url are filled in once the GitHub repo exists.
+site_url: https://siddharthpaul2005.github.io/Intelligent_systems-dev/
+repo_url: https://github.com/siddharthpaul2005/Intelligent_systems-dev
+repo_name: Intelligent_systems-dev
 
 theme:
   name: material

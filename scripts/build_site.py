@@ -115,7 +115,8 @@ def load_progress() -> dict:
 
 
 def build_progress_page(progress: dict) -> str:
-    all_topics = [t for ph in progress["phases"] for t in ph["topics"]]
+    groups = progress["phases"] + progress.get("engineering_track", [])
+    all_topics = [t for ph in groups for t in ph["topics"]]
     counts = {s: sum(t["status"] == s for t in all_topics) for s in STATUS_ORDER}
     lines = [
         "# Progress",
@@ -128,7 +129,10 @@ def build_progress_page(progress: dict) -> str:
         f"| **Total** | **{len(all_topics)}** |",
         "",
     ]
-    for ph in progress["phases"]:
+    for ph in groups:
+        if ph is progress.get("engineering_track", [None])[0]:
+            lines += ["---", "", "# Engineering track", "",
+                      "Studied alongside the phases, not after them.", ""]
         done = sum(STATUS_ORDER.index(t["status"]) >= 2 for t in ph["topics"])
         lines += [f"## {ph['title']}", "", f"{done}/{len(ph['topics'])} topics at Implemented or higher.", "",
                   "| Topic | Status | Evidence |", "|---|---|---|"]

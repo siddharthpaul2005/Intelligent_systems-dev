@@ -74,6 +74,16 @@ NN-area/MM-topic/
   experiments/     # reproducible scripts; record seed, hardware, results
 ```
 
+## Engineering track (interleaved, not a later phase)
+
+`progress.yaml` → `engineering_track`: PyTorch internals, systems programming (C/C++,
+architecture, OS, concurrency, tooling), GPU programming (CUDA, Triton), and distributed
+systems (collectives, DDP/FSDP, tensor/pipeline parallelism, serving). Schedule these
+alongside the math/ML phases when they become relevant, e.g. C++ and computer architecture
+during phases 0–2, PyTorch internals right after the NumPy autograd engine, CUDA once
+Transformers are built. Code is held to a professional engineering standard: tests,
+profiling, clean structure.
+
 ## Status ladder (in `curriculum/progress.yaml`)
 
 `NOT_STARTED → LEARNING → IMPLEMENTED → EXPERIMENTED → DOCUMENTED → MASTERED`
